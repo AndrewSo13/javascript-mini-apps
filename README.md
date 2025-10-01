@@ -1,2 +1,6 @@
-# javascript-mini-apps
- маленькі JS-програми, що працюють у браузері.
+# JavaScript Mini Apps ⚡
+
+Міні-застосунки на чистому JS.
+
+- `todo.html` — ToDo лист
+- `calculator.html` — простий калькулятор
